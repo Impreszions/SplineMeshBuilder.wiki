@@ -28,7 +28,7 @@ Using a combination of splines, create static mesh assets such as rails, stairs 
 [Starting Out: Step-by-Step Guide](https://www.youtube.com/watch?v=1fCdp8pSH10&feature=youtu.be)
 
 ## Documentation
-[Overview](https://github.com/Impreszions/SplineMeshBuilder/wiki/Rave-Spline-and-Mesh-Builder---Overview)
+[Overview](https://github.com/Impreszions/SplineMeshBuilder/wiki/Overview)
 
-[Starting Out: Step by Step Guide](https://github.com/Impreszions/SplineMeshBuilder/wiki/Rave-Spline-and-Mesh-Builder---Step-by-Step-Guide)
+[Starting Out: Step by Step Guide](https://github.com/Impreszions/SplineMeshBuilder/wiki/Step-by-Step-Guide)
 
