@@ -120,7 +120,7 @@ the actor's detail pane, it will display the following:
 position along the path spline that matches the
 original orientation.
 
-![Using Mesh Path for Non-Path Like Objects](http://impreszions.com/splinemeshbuilder/wiki/wiki6.png)
+![Using Mesh Path for Non-Path Like Objects](http://impreszions.com/splinemeshbuilder/wiki/wiki6a.png)
 
 ### USING MESH PATH FOR NON-PATH LIKE OBJECTS
 
@@ -173,7 +173,7 @@ parameter that actually offsets the vertices for its caps,
 but it might introduce missing faces when the spline
 intersects itself when a high offset is used.
 
-![Sharp Corners](http://impreszions.com/splinemeshbuilder/wiki/wiki9.png)
+![Sharp Corners](http://impreszions.com/splinemeshbuilder/wiki/wiki9a.png)
 
 ### SHARP CORNERS
 
@@ -235,7 +235,7 @@ transform to be relative to its specified spline.
 4. The component's transform will be updated to be 
 based on the spline.
 
-![Mesh Repeater](http://impreszions.com/splinemeshbuilder/wiki/wiki13.png)
+![Mesh Repeater](http://impreszions.com/splinemeshbuilder/wiki/wiki13a.png)
 
 ### MESH REPEATER
 
@@ -263,7 +263,7 @@ You can then use that entire group as the source
 for a Mesh Repeater component and all components
 under the group will be repeated.
 
-![Mesh Bender](http://impreszions.com/splinemeshbuilder/wiki/wiki14.png)
+![Mesh Bender](http://impreszions.com/splinemeshbuilder/wiki/wiki14a.png)
 
 ### MESH BENDER
 
@@ -352,7 +352,7 @@ still experimental. It works for simple spline shapes
 (like sharp corners) but have not been fully tested
 with more complex shapes.
 
-![Optimization (Curve Angle Tolerance)](http://impreszions.com/splinemeshbuilder/wiki/wiki18.png)
+![Optimization (Curve Angle Tolerance)](http://impreszions.com/splinemeshbuilder/wiki/wiki18a.png)
 
 ### OPTIMIZATION (CURVE ANGLE TOLERANCE)
 
@@ -376,7 +376,7 @@ Use this to quickly create lower poly versions
 (LOD) to be exported.
 
 
-![Optimization (Mesh Paths)](http://impreszions.com/splinemeshbuilder/wiki/wiki19.png)
+![Optimization (Mesh Paths)](http://impreszions.com/splinemeshbuilder/wiki/wiki19a.png)
 
 ### OPTIMIZATION (MESH PATHS)
 
@@ -406,7 +406,7 @@ gradual change to the vertices, thus reducing the
 effect of broken corners.
 
 
-![Complex Compositions](http://impreszions.com/splinemeshbuilder/wiki/wiki20.png)
+![Complex Compositions](http://impreszions.com/splinemeshbuilder/wiki/wiki20a.png)
 
 ### COMPLEX COMPOSITIONS
 
