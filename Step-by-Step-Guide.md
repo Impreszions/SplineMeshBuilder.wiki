@@ -1,4 +1,3 @@
-### STEP BY STEP GUIDE
 NOTE: A different step-by-step guide can be viewed via the link: [Starting Out: Step by Step Guide](https://www.youtube.com/watch?v=1fCdp8pSH10&feature=youtu.be)
 
 
