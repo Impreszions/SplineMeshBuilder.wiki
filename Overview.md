@@ -415,5 +415,5 @@ You can then export the completed mesh as a
 single static mesh UAsset to be used
 anywhere else!
 
-Check out the StepByStepGuide map to
+Check out the [Step-by-Step Guide](https://github.com/Impreszions/SplineMeshBuilder/wiki/Step-by-Step-Guide) to
 begin creating your masterpiece!
