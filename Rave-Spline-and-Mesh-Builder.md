@@ -1,6 +1,5 @@
 ![Rave Spline and Mesh Builder](http://impreszions.com/splinemeshbuilder/wiki/wiki0.png)
 
-## Rave Spline and Mesh Builder
 Rave Spline and Mesh Builder is a plugin for Unreal&reg; Engine 4.
 
 Create static meshes using splines. Includes a specialized spline editor tool for easy creation of simple common shapes.
