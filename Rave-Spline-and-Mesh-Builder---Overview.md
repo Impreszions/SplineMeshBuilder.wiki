@@ -120,7 +120,6 @@ the actor's detail pane, it will display the following:
 position along the path spline that matches the
 original orientation.
 
-![Using Mesh Path for Non-Path Like Objects](http://impreszions.com/splinemeshbuilder/wiki/wiki6.png)
 
 ### USING MESH PATH FOR NON-PATH LIKE OBJECTS
 
