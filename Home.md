@@ -14,7 +14,7 @@ Easily create splines with rounded corners and other complex features. Use a set
 Using a combination of splines, create static mesh assets such as rails, stairs and furniture! Modify the shapes anytime within the editor. Your creations can also be exported to a static mesh asset to be reused anywhere else! 
 
 ## Links
-[UE4 Marketplace](#)
+[UE4 Marketplace](https://www.unrealengine.com/marketplace/rave-spline-and-mesh-builder)
 
 [Example Project 4.16](http://impreszions.com/splinemeshbuilder/RaveSplineMeshBuilderExample.zip)
 
