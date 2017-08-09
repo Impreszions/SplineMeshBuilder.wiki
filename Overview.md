@@ -1,7 +1,5 @@
 ![Overview](http://impreszions.com/splinemeshbuilder/wiki/wiki0.png)
 
-## OVERVIEW
-
 This Wiki gives an overview on how to begin using the Rave Spline and Mesh Builder plugin.
 You can also view these steps within the Unreal Engine in the [Example Project](http://impreszions.com/splinemeshbuilder/RaveSplineMeshBuilderExample.zip)
 
